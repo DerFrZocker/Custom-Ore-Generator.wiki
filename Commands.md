@@ -1,0 +1,10 @@
+| Commands                                                          | Description                                                                                                                                                                     |           Permission           |
+|-------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------:|
+| `oregen reload`                                                   | Reload the Plugin                                                                                                                                                               | `custom.ore.gen.reload`        |
+| `oregen create <world> <name> <material> [<ore-generator>]`       | Creates a new Ore-Config, in which you can set values                                                                                                                           | `custom.ore.gen.create`        |
+| `oregen set value <world> <ore-config> <setting> <value>`         | Set a setting value to the ore config                                                                                                                                           | `custom.ore.gen.set.value`     |
+| `oregen set biome <world> <ore-config> <biome> ...`               | Set the biomes in which the ore should be generate. You can set multiple Biomes, by separate them with a space. Biomes that are already set to the ore config, gets override. | `custom.ore.gen.set.biome`     |
+| `oregen set customdata <world> <ore-config> <customdata> <value>` | Set a custom data to the ore config                                                                                                                                             | `custom.ore.gen.set.customdata`|
+
+
+All commands have Tab Completions.
