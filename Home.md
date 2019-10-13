@@ -3,6 +3,7 @@
 This Wiki is in build!
 
 
+* [How to begin](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Create-Custom-ore)
 * [Commands](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Commands)
 * [Settings](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Settings)
 * [Customdata](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Customdata)
