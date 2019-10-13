@@ -8,7 +8,7 @@ Variables:<br>
 `name`: The name of the Ore config, the name can only contain the following characters a-z, A-Z, 0-9, - and _. The name is used as a seed parameter.<br>
 `material`: The block which should be generated<br>
 `ore-generator`: Which generator should be use, if not specific the `vanilla minable generator` is use.<br>
-`block-selector`: Which block selector should be use, if not specific the `count range` block selector is use.<br>
+`block-selector`: Which block selector should be use, if not specific the `count range` block selector is use.
 <br><br>
 ## Step 2: Set Replace material
 
