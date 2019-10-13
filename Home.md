@@ -7,3 +7,5 @@ This Wiki is in build!
 * [Settings](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Settings)
 * [Customdata](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Customdata)
   * [Skull Texture](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Skull-texture)
+  * [Facing](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Facing)
+  * [Direction](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Direction)
