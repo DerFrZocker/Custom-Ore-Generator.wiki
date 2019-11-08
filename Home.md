@@ -10,3 +10,5 @@ This Wiki is in build!
   * [Skull Texture](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Skull-texture)
   * [Facing](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Facing)
   * [Direction](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Direction)
+* Examples
+  * [Air generation 1 by Lothari](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Example:-air-generation-1)
