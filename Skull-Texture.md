@@ -1,4 +1,4 @@
-With the custom data you can set custom textures to skulls.
+With this custom data you can set custom textures to skulls.
 
 The Material must be `SKULL` in Minecraft version 1.8 - 1.12.2. From Minecraft version 1.13 upwards it must be `PLAYER_HEAD`or `PLAYER_WALL_HEAD`.
 
