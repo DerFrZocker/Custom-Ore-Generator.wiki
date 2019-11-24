@@ -10,5 +10,8 @@ This Wiki is in build!
   * [Skull Texture](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Skull-texture)
   * [Facing](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Facing)
   * [Direction](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Direction)
+  * [Command](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Command)
+  * [Auto](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Auto)
+  * [Tick Block](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Tick-Block)
 * Examples
   * [Air generation 1 by Lothari](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Example:-air-generation-1)
