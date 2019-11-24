@@ -1,4 +1,4 @@
-With the command custom data you can set commands to command blocks.
+With this custom data you can set commands to command blocks.
 
 The Material must be `COMMAND`, `COMMAND_REPEATING` (since MC 1.9) or `COMMAND_CHAIN` (since MC 1.9) for Minecraft version 1.8 - 1.12.2. From Minecraft version 1.13 - 1.14.4 it must be `COMMAND_BLOCK`, `CHAIN_COMMAND_BLOCK` or `REPEATING_COMMAND_BLOCK`.
 
