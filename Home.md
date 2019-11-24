@@ -1,6 +1,7 @@
 # Custom-Ore-Generator
 
-This Wiki is in build!
+This Wiki is in build!<br>
+You are welcome to contribute this wiki. If you contribute to this wiki, you will be added as Contributor on the spigot resource page of this plugin.
 
 
 * [How to begin](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Create-Custom-ore)
