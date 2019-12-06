@@ -14,5 +14,6 @@ You are welcome to contribute this wiki. If you contribute to this wiki, you wil
   * [Command](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Command)
   * [Auto](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Auto)
   * [Tick Block](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Tick-Block)
+  * [ItemMods](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/ItemMods)
 * Examples
   * [Air generation 1 by Lothari](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Example:-air-generation-1)
