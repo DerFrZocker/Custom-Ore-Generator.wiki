@@ -7,6 +7,10 @@ You are welcome to contribute this wiki. If you contribute to this wiki, you wil
 * [How to begin](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Create-Custom-ore)
 * [Commands](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Commands)
 * [Settings](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Settings)
+* Ore Generators
+  * [Vanilla minable generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Vanilla-minable-generator)
+  * [Single ore generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Single-ore-Generator)
+  * [Glow stone generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Glow-stone-generator)
 * [Customdata](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Customdata)
   * [Skull Texture](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Skull-texture)
   * [Facing](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Facing)
@@ -15,5 +19,7 @@ You are welcome to contribute this wiki. If you contribute to this wiki, you wil
   * [Auto](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Auto)
   * [Tick Block](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Tick-Block)
   * [ItemMods](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/ItemMods)
+  * [NBT Tag](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/NBT-Tag)
+  * [Variant](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Variant)
 * Examples
   * [Air generation 1 by Lothari](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Example:-air-generation-1)
