@@ -1,0 +1,2 @@
+With this Custom data you can set variant types of blocks such as diorit from stone. <br>
+This custom data is only in Minecraft version 1.8 - 1.12.2 present. Since in Minecraft version 1.13 and higher the sub id of blocks was removed.
