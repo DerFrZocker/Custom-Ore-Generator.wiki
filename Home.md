@@ -22,5 +22,6 @@ You are welcome to contribute to this wiki. If you contribute to this wiki, you 
   * [ItemMods](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/ItemMods)
   * [NBT Tag](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/NBT-Tag)
   * [Variant](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Variant)
+  * [Block State](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Block-State)
 * Examples
   * [Air generation 1 by Lothari](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Example:-air-generation-1)
