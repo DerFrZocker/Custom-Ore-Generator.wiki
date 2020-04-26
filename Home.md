@@ -11,6 +11,7 @@ You are welcome to contribute to this wiki. If you contribute to this wiki, you 
   * [Vanilla minable generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Vanilla-minable-generator)
   * [Single ore generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Single-ore-Generator)
   * [Glow stone generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Glow-stone-generator)
+  * [Root generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Root-generator)
 * [Customdata](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Customdata)
   * [Skull Texture](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Skull-texture)
   * [Facing](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Facing)
