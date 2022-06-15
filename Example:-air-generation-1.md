@@ -1,6 +1,6 @@
 # Air Generation 1 by Lothari
 <br>
-This Example while generated large air cavities, which generates a nice looking cave biome.
+This Example generates large air cavities, which make a nice looking cave biome.
 
 ## Images:
 
