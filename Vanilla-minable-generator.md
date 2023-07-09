@@ -1,4 +1,4 @@
-The `VANILLA_MINABLE_GENERATOR` is Minecraft's default ore generator. It is used to generated all sorts of Ores like, `Dimaond`, `Coal`, `Iron` ... The generated shape is a ellipsoid, which is rotated randomly around its axis.
+The `VANILLA_MINABLE_GENERATOR` is Minecraft's default ore generator. It is used to generated all sorts of Ores like, `Diamond`, `Coal`, `Iron` ... The generated shape is a ellipsoid, which is rotated randomly around its axis.
 
 It has only one setting:<br>
 **`VEIN_SIZE`**: The Vein Size controls how much Ores get generated. The default value is `0` <br><br>
