@@ -1,27 +1,42 @@
 # Custom-Ore-Generator
 
-This Wiki is in build!<br>
-You are welcome to contribute to this wiki. If you contribute to this wiki, you will be added as Contributor on the spigot resource page of this plugin.
+Welcome to the official Wiki for the Custom-Ore-Generator Minecraft plugin! This plugin allows server administrators to create and customize how ores generate in their Minecraft worlds, offering extensive control over material, distribution, and unique properties.
 
+This Wiki is currently under construction. Your contributions are welcome and appreciated! If you contribute, you will be recognized as a Contributor on the plugin's Spigot resource page.
 
-* [How to begin](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Create-Custom-ore)
-* [Commands](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Commands)
-* [Settings](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Settings)
-* Ore Generators
-  * [Vanilla minable generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Vanilla-minable-generator)
-  * [Single ore generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Single-ore-Generator)
-  * [Glow stone generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Glow-stone-generator)
-  * [Root generator](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Root-generator)
-* [Customdata](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Customdata)
-  * [Skull Texture](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Skull-texture)
-  * [Facing](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Facing)
-  * [Direction](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Direction)
-  * [Command](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Command)
-  * [Auto](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Auto)
-  * [Tick Block](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Tick-Block)
-  * [ItemMods](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/ItemMods)
-  * [NBT Tag](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/NBT-Tag)
-  * [Variant](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Variant)
-  * [Block State](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Block-State)
-* Examples
-  * [Air generation 1 by Lothari](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Example:-air-generation-1)
+## Table of Contents
+
+*   [Getting Started](Create-Custom-ore)
+*   [Commands](Commands)
+*   [Settings](Settings)
+
+### Ore Generators
+
+*   [Vanilla Minable Generator](Vanilla-minable-generator)
+*   [Single Ore Generator](Single-ore-Generator)
+*   [Glowstone Generator](Glow-stone-generator)
+*   [Root Generator](Root-generator)
+
+### Block Selectors
+
+*   [Count Range Block Selector](Count-Range-Block-Selector)
+*   [Highest Block Block Selector](Highest-Block-Block-Selector)
+
+### Custom Data
+
+*   [Customdata Overview](Customdata)
+*   [Auto](Auto)
+*   [Block State](Block-State)
+*   [Command](Command)
+*   [Direction](Direction)
+*   [Facing](Facing)
+*   [ItemMods](ItemMods)
+*   [NBT Tag](NBT-Tag)
+*   [Skull Texture](Skull-Texture)
+*   [Tick Block](Tick-Block)
+*   [Variant](Variant)
+*   [Oraxen](Oraxen)
+
+### Examples
+
+*   [Air Generation 1 by Lothari](Example:-air-generation-1)
