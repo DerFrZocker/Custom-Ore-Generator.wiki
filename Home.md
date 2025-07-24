@@ -25,18 +25,18 @@ This Wiki is currently under construction. Your contributions are welcome and ap
 ### Custom Data
 
 *   [Custom Data Overview](CustomData-Overview)
-*   [Auto](Auto---Custom-Data)
-*   [Block State](Block-State---Custom-Data)
-*   [Command](Command---Custom-Data)
-*   [Direction](Direction---Custom-Data)
-*   [Facing](Facing---Custom-Data)
-*   [ItemMods](ItemMods---Custom-Data)
-*   [NBT Tag](NBT-Tag---Custom-Data)
-*   [Skull Texture](Skull-Texture---Custom-Data)
-*   [Tick Block](Tick-Block---Custom-Data)
-*   [Variant](Variant---Custom-Data)
-*   [Oraxen](Oraxen---Custom-Data)
+*   [Auto](Auto-‐-Custom-Data)
+*   [Block State](Block-State-‐-Custom-Data)
+*   [Command](Command-‐-Custom-Data)
+*   [Direction](Direction-‐-Custom-Data)
+*   [Facing](Facing-‐-Custom-Data)
+*   [ItemMods](ItemMods-‐-Custom-Data)
+*   [NBT Tag](NBT-Tag-‐-Custom-Data)
+*   [Skull Texture](Skull-Texture-‐-Custom-Data)
+*   [Tick Block](Tick-Block-‐-Custom-Data)
+*   [Variant](Variant-‐-Custom-Data)
+*   [Oraxen](Oraxen-‐-Custom-Data)
 
 ### Examples
 
-*   [Air Generation 1 by Lothari](DerFrZocker/Custom-Ore-Generator/wiki/Example:-air-generation-1)
+*   [Air Generation 1 by Lothari](/wiki/Example:-air-generation-1)
