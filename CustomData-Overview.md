@@ -7,14 +7,14 @@ To set custom data for an ore configuration, use the `/oregen set customdata <or
 ## Available Custom Data Types
 
 *   [Auto](Auto-Custom-Data)
-*   [Block State](Block-State-Custom-Data)
+*   [Block State](Block-State---Custom-Data)
 *   [Command](Command-Custom-Data)
 *   [Direction](Direction-Custom-Data)
 *   [Facing](Facing-Custom-Data)
 *   [ItemMods](ItemMods-Custom-Data)
-*   [NBT Tag](NBT-Tag-Custom-Data)
-*   [Skull Texture](Skull-Texture-Custom-Data)
-*   [Tick Block](Tick-Block-Custom-Data)
+*   [NBT Tag](NBT-Tag---Custom-Data)
+*   [Skull Texture](Skull-Texture---Custom-Data)
+*   [Tick Block](Tick-Block---Custom-Data)
 *   [Variant](Variant-Custom-Data)
 *   [Oraxen](Oraxen-Custom-Data)
 
