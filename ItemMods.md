@@ -1,6 +1,21 @@
-With this custom data, you can set custom blocks from the Plugin [ItemMods](https://www.spigotmc.org/resources/72461/).
+# ItemMods Custom Data
 
-In order to set the custom data, the material of the ore-config must be the same as the material of the custom block.
-The value is the name of the custom block. 
+The `ITEM_MODS` custom data allows you to assign a custom block from the ItemMods plugin to a generated spawner block. This enables you to generate spawners that visually represent custom blocks defined by ItemMods.
 
-This custom data is only available for Minecraft version 1.13 and higher, and when ItemMods version 1.1.6 or higher installed is.
+*   **Name**: `ITEM_MODS`
+*   **Type**: String
+*   **Applicable Materials**: `SPAWNER`
+
+## Usage
+
+To set the `ITEM_MODS` custom data, you provide a string in the format `pack_name:block_name`, where `pack_name` is the name of your ItemMods resource pack and `block_name` is the identifier of the custom block within that pack.
+
+**Important**: This custom data requires the [ItemMods plugin](https://www.spigotmc.org/resources/itemmods-custom-items-blocks-1-14-4-1-18-2.72461/) to be installed on your server.
+
+## Example
+
+To generate a spawner that looks like a custom block named `my_custom_block` from an ItemMods pack named `my_pack`:
+
+```
+/oregen set customdata my_custom_spawner ITEM_MODS "my_pack:my_custom_block"
+```
