@@ -1,33 +1,65 @@
-# How to create a custom ore
+# How to Create a Custom Ore
+## 1. Using the In-Game GUI (Minecraft 1.15+)
 
-## If you are using Minecraft version 1.15 or higher:
+For Minecraft versions 1.15 and above, you can use the interactive in-game GUI. Simply type `/oregen create` and follow the on-screen prompts to define your ore configuration.
 
-By typing `/oregen create` a dialog / gui based create process begins. Follow the steps the dialog / gui shows you to create your ore-config. <br><br>
-**Note**: This feature is in development, It is lacking some feature, information and has some bugs. I would highly appreciate it if you send me feedback of this feature e.g. Which part you like, which part you don't like.<br><br><br>
+<!--
+WIP :D.
+<img src="https://i.imgur.com/img.png" width="500" height="300">
+-->
 
-## If you are using a Minecraft version which is lower than 1.15:
+## 2. Using Commands (All Minecraft Versions)
 
-### Step 1: Create a new OreConfig
+For all Minecraft versions, you can create and manage ore configurations using commands. The plugin saves these configurations as YAML files in your server's `plugins/CustomOreGenerator/ore-configs/` directory.
 
-To create a Custom ore you must first create a new OreConfig, you can do this with the command `oregen create <name> <material> [<ore-generator>] [<block-selector>]`<br>
-Variables:<br>
-`name`: The name of the Ore config, the name can only contain the following characters a-z, A-Z, 0-9, - and _. The name is used as a seed parameter.<br>
-`material`: The block which should be generated<br>
-`ore-generator`: Which generator should be use, if not specific the `vanilla minable generator` is use.<br>
-`block-selector`: Which block selector should be use, if not specific the `count range` block selector is use.
-<br><br>
-### Step 2: Set Replace material
+**<span style="color:red">WARNING:</span>** Directly editing these YAML files is **NOT RECOMMENDED** unless you are 1000% sure about what you are doing. Incorrect modifications can corrupt your ore configurations. Always use the in-game commands or GUI for safe management.
 
-After you create a new Ore Config you must set the material(s) on which your ore should get generated. This is typical the material that makes up the floor (Overworld: stone, End: end stone, Nether: netherrack). 
-To set the replace material use the command: `/oregen set replace-material <ore-config> <material> ...`
-<br><br>
-### Step 3: Set values
+### Conceptual YAML Structure for an Ore Configuration:
 
-Now you must set the settings of the ore config, this settings depends on which ore-generator and block-selector you selected. You can find a list of Settings [here](https://github.com/DerFrZocker/Custom-Ore-Generator/wiki/Settings).
+```yaml
+# This is a simplified example of how an ore configuration looks in YAML.
+# DO NOT directly create or modify files based on this unless you know exactly what you're doing.
+value:
+  ==: CustomOreGenerator#OreConfig
+  name: my_custom_ore_name
+  material: STONE
+  ore-generator: VANILLA_MINABLE_GENERATOR
+  block-selector: COUNT_RANGE
+  activated: true
+  generated-all: false
+  replace-materials:
+    - STONE
+    - DIRT
+  ore-settings:
+    VEIN_SIZE: 8
+  # ... other settings or custom data as applicable
+```
 
-To set this setting you can use the command `/oregen set value <ore-config> <setting> <value>`
-<br><br>
-### Step 4: Add the Ore config to a world
+### Command-Line Steps:
 
-On the last step you must add the created ore-config to a world.
-You can do this with the command: `/oregen add ore-config <world> <ore-config> [<position>]`
+Here are the general steps to create an ore configuration using commands:
+
+1.  **Create the basic ore configuration:**
+    `/oregen create <name> <material> [<ore-generator>] [<block-selector>]`
+    *   `<name>`: A unique identifier (alphanumeric, hyphens, underscores only).
+    *   `<material>`: The Minecraft block type (e.g., `DIAMOND_ORE`).
+    *   `[<ore-generator>]` (Optional): Defaults to `VANILLA_MINABLE_GENERATOR`.
+    *   `[<block-selector>]` (Optional): Defaults to `COUNT_RANGE`.
+
+2.  **Define replacement materials:**
+    `/oregen set replace-material <ore-config> <material> ...`
+    *   Specify which blocks your custom ore should replace (e.g., `STONE`, `NETHERRACK`).
+
+3.  **Configure ore settings:**
+    `/oregen set value <ore-config> <setting> <value>`
+    *   Adjust generator and block selector specific settings (e.g., `VEIN_SIZE`, `MIN_HEIGHT`). Refer to [Settings](Settings) for details.
+
+4.  **Add custom data (optional):**
+    `/oregen set customdata <ore-config> <customdata> <value>`
+    *   Apply advanced properties like NBT tags or block states. Refer to [Customdata Overview](Customdata) for details.
+
+5.  **Add the ore configuration to a world:**
+    `/oregen add ore-config <world> <ore-config> [<position>]`
+    *   Enable generation in a specific world.
+
+For detailed command usage and parameters, refer to the [Commands](Commands) page.
