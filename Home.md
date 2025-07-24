@@ -20,7 +20,7 @@ This Wiki is currently under construction. Your contributions are welcome and ap
 ### Block Selectors
 
 *   [Count Range Block Selector](Count-Range-‐-Block-Selector)
-*   [Highest Block Block Selector](Highest-Block---Block-Selector)
+*   [Highest Block Block Selector](Highest-Block-‐-Block-Selector)
 
 ### Custom Data
 
