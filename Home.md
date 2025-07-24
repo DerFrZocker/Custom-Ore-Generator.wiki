@@ -6,7 +6,7 @@ This Wiki is currently under construction. Your contributions are welcome and ap
 
 ## Table of Contents
 
-*   [Getting Started](Create-Custom-ore)
+*   [Getting Started](Create-Custom-ore-‐-Guide)
 *   [Commands](Commands)
 *   [Settings](Settings)
 
