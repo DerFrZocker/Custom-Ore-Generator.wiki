@@ -12,15 +12,15 @@ This Wiki is currently under construction. Your contributions are welcome and ap
 
 ### Ore Generators
 
-*   [Vanilla Minable Generator](Vanilla-minable-generator)
-*   [Single Ore Generator](Single-ore-Generator)
-*   [Glowstone Generator](Glow-stone-generator)
+*   [Vanilla Minable Generator](Vanilla-Minable-Generator)
+*   [Single Ore Generator](Single-Ore-Generator)
+*   [Glowstone Generator](Glowstone-Generator)
 *   [Root Generator](Root-generator)
 
 ### Block Selectors
 
-*   [Count Range Block Selector](Count-Range-Block-Selector)
-*   [Highest Block Block Selector](Highest-Block-Block-Selector)
+*   [Count Range Block Selector](Count-Range-‐-Block-Selector)
+*   [Highest Block Block Selector](Highest-Block---Block-Selector)
 
 ### Custom Data
 
