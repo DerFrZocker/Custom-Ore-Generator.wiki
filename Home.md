@@ -39,4 +39,4 @@ This Wiki is currently under construction. Your contributions are welcome and ap
 
 ### Examples
 
-*   [Air Generation 1 by Lothari](Example:-air-generation-1)
+*   [Air Generation 1 by Lothari](/Example:-air-generation-1)
