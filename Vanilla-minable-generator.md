@@ -1,8 +1,20 @@
-The `VANILLA_MINABLE_GENERATOR` is Minecraft's default ore generator. It is used to generated all sorts of Ores like, `Diamond`, `Coal`, `Iron` ... The generated shape is a ellipsoid, which is rotated randomly around its axis.
+# Vanilla Minable Generator
 
-It has only one setting:<br>
-**`VEIN_SIZE`**: The Vein Size controls how much Ores get generated. The default value is `0` <br><br>
-**Note**: The set value is only the maximum possible Vein Size, it can and will generated smaller sized Veins. If you set the Vein Size to a small number like one or two, it will generated no Ore at all. Use for this case the `SINGLE_ORE_GENERATOR`.
+The `VANILLA_MINABLE_GENERATOR` is the default ore generator and mimics the behavior of vanilla Minecraft ore generation. It generates ores in veins, similar to how diamonds or coal generate naturally.
+
+## Settings
+
+This generator utilizes several settings to control its behavior. These settings can be configured using the `/oregen set value` command.
+
+*   **`VEIN_SIZE`**: The maximum number of blocks in a single ore vein. The actual vein size may vary.
+
+## Example Usage
+
+To set the `VEIN_SIZE`:
+
+```
+/oregen set value my_diamond_ore VEIN_SIZE 8
+```
 <br><br><br>
 <img src="https://i.imgur.com/4FhUS6a.png" width="500" height="300">
 <img src="https://i.imgur.com/aL2g5VG.png" width="500" height="300">
